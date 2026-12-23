@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Opoku Gideon | Software Engineer Portfolio</title>
+    <meta name="description" content="Opoku Gideon is a software engineering student and developer based in Kumasi, Ghana.">
+    <title>Opoku Gideon | Software Engineer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a192f'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial' font-size='32' font-weight='700' fill='%2300d4ff'%3EOG%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -14,11 +16,11 @@
             <div class="logo">
                 <span class="logo-text">OG</span><span class="logo-dot">.</span>
             </div>
-            <div class="menu-toggle" id="menuToggle">
+            <button class="menu-toggle" id="menuToggle" type="button" aria-controls="navMenu" aria-expanded="false" aria-label="Open navigation menu">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
@@ -38,11 +40,11 @@
                 <div class="cta-btns">
                     <a href="#contact" class="btn btn-primary">
                         <span>Get In Touch</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i>
                     </a>
                     <a href="cv Gideon.pdf" class="btn btn-secondary" download>
                         <span>Download CV</span>
-                        <i class="fas fa-download"></i>
+                        <i class="fas fa-download" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
@@ -53,7 +55,7 @@
             </div>
         </div>
         <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
         </div>
     </header>
 
@@ -63,8 +65,8 @@
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>I am a 27-year-old software engineering student at Ghana Communication Technology University. With a background in Visual Art, I combine technical logic with creative design to build innovative solutions.</p>
-                    <p>My journey in tech started with a passion for problem-solving and has evolved into a commitment to crafting user-centric applications. I believe in continuous learning and staying updated with emerging technologies.</p>
+                    <p>I am a software engineering student at Ghana Communication Technology University, with a foundation in visual art. I combine technical problem-solving with strong visual design to build practical, user-focused applications.</p>
+                    <p>I am focused on developing reliable web solutions, improving my engineering fundamentals, and learning modern technologies through hands-on projects. I enjoy turning ideas into accessible experiences that are clean, maintainable, and useful.</p>
                     <div class="about-stats">
                         <div class="stat">
                             <h4>2+</h4>
@@ -82,17 +84,17 @@
                 </div>
                 <div class="about-features">
                     <div class="feature-card">
-                        <i class="fas fa-code"></i>
+                        <i class="fas fa-code" aria-hidden="true"></i>
                         <h3>Clean Code</h3>
                         <p>Writing maintainable and scalable code following best practices</p>
                     </div>
                     <div class="feature-card">
-                        <i class="fas fa-palette"></i>
+                        <i class="fas fa-palette" aria-hidden="true"></i>
                         <h3>Creative Design</h3>
                         <p>Blending aesthetics with functionality to create engaging UIs</p>
                     </div>
                     <div class="feature-card">
-                        <i class="fas fa-cogs"></i>
+                        <i class="fas fa-cogs" aria-hidden="true"></i>
                         <h3>Problem Solving</h3>
                         <p>Tackling complex challenges with innovative solutions</p>
                     </div>
@@ -107,53 +109,53 @@
             <h2 class="section-title">Technical Stack</h2>
             <div class="skills-wrapper">
                 <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <h3><i class="fas fa-code" aria-hidden="true"></i> Programming Languages</h3>
                     <div class="skill-list">
                         <div class="skill-item">
                             <span>Python</span>
                             <div class="skill-bar">
-                                <div class="skill-progress" style="width: 85%"></div>
+                                <div class="skill-progress skill-python"></div>
                             </div>
                         </div>
                         <div class="skill-item">
                             <span>JavaScript</span>
                             <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
+                                <div class="skill-progress skill-javascript"></div>
                             </div>
                         </div>
                         <div class="skill-item">
                             <span>C++</span>
                             <div class="skill-bar">
-                                <div class="skill-progress" style="width: 75%"></div>
+                                <div class="skill-progress skill-cpp"></div>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3><i class="fas fa-tools"></i> Web & Tools</h3>
+                    <h3><i class="fas fa-tools" aria-hidden="true"></i> Web &amp; Tools</h3>
                     <div class="skill-list">
                         <div class="skill-item">
-                            <span>PHP & SQL</span>
+                            <span>PHP &amp; SQL</span>
                             <div class="skill-bar">
-                                <div class="skill-progress" style="width: 80%"></div>
+                                <div class="skill-progress skill-php"></div>
                             </div>
                         </div>
                         <div class="skill-item">
-                            <span>HTML & CSS</span>
+                            <span>HTML &amp; CSS</span>
                             <div class="skill-bar">
-                                <div class="skill-progress" style="width: 90%"></div>
+                                <div class="skill-progress skill-html"></div>
                             </div>
                         </div>
                         <div class="skill-item">
                             <span>Windows Server Admin</span>
                             <div class="skill-bar">
-                                <div class="skill-progress" style="width: 70%"></div>
+                                <div class="skill-progress skill-windows"></div>
                             </div>
                         </div>
                         <div class="skill-item">
                             <span>Adobe Photoshop</span>
                             <div class="skill-bar">
-                                <div class="skill-progress" style="width: 75%"></div>
+                                <div class="skill-progress skill-photoshop"></div>
                             </div>
                         </div>
                     </div>
@@ -162,11 +164,7 @@
         </div>
     </section>
 
-    
-
-
-   
-<!-- Education Section -->
+    <!-- Education Section -->
     <section id="education" class="education-section">
         <div class="container">
             <h2 class="section-title">Education</h2>
@@ -176,7 +174,7 @@
                     <div class="timeline-content">
                         <h3>BSc. Software Engineering Technology</h3>
                         <p class="institution">Ghana Communication Technology University</p>
-                        <p class="period"><i class="fas fa-calendar"></i> 2024 — 2027</p>
+                        <p class="period"><i class="fas fa-calendar" aria-hidden="true"></i> 2024 — 2027</p>
                         <p class="description">Currently pursuing advanced degree in software engineering with focus on modern development practices.</p>
                     </div>
                 </div>
@@ -185,7 +183,7 @@
                     <div class="timeline-content">
                         <h3>Diploma in Software Engineering</h3>
                         <p class="institution">C.K. Tedam University of Technology</p>
-                        <p class="period"><i class="fas fa-calendar"></i> 2021 — 2023</p>
+                        <p class="period"><i class="fas fa-calendar" aria-hidden="true"></i> 2021 — 2023</p>
                         <p class="description">Completed foundational software engineering studies with hands-on project experience.</p>
                     </div>
                 </div>
@@ -200,30 +198,29 @@
             <div class="contact-content">
                 <div class="contact-info">
                     <div class="contact-card">
-                        <i class="fas fa-phone"></i>
+                        <i class="fas fa-phone" aria-hidden="true"></i>
                         <h3>Phone</h3>
                         <p>
-                            <a href="tel:+233594188747">0594188747</a> / 
+                            <a href="tel:+233594188747">0594188747</a> /
                             <a href="tel:+233200021152">0200021152</a>
                         </p>
                     </div>
                     <div class="contact-card">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <h3>Email</h3>
                         <p><a href="mailto:Gideonopoku724@gmail.com">Gideonopoku724@gmail.com</a></p>
                     </div>
                     <div class="contact-card">
-                        <i class="fas fa-map-marker-alt"></i>
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
                         <h3>Location</h3>
                         <p>Adum-Kumasi, Ghana</p>
                     </div>
                 </div>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/opoku-gideon" class="social-icon" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
-                    <a href="https://wa.me/+233594188747" class="social-icon" title="WhatsApp (0594188747)" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://wa.me/+233200021152" class="social-icon" title="WhatsApp (0200021152)" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.linkedin.com/in/gideon-opoku-a4b193260/" class="social-icon" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://github.com/RealHope1" class="social-icon" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i></a>
+                    <a href="https://wa.me/233594188747" class="social-icon" title="WhatsApp (0594188747)" aria-label="WhatsApp 0594188747" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                    <a href="https://wa.me/233200021152" class="social-icon" title="WhatsApp (0200021152)" aria-label="WhatsApp 0200021152" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
@@ -232,8 +229,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Opoku Gideon. All rights reserved.</p>
-            
+            <p>&copy; <span id="currentYear">2026</span> Opoku Gideon. All rights reserved.</p>
         </div>
     </footer>
 

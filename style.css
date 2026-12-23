@@ -152,6 +152,9 @@ a:hover {
     flex-direction: column;
     cursor: pointer;
     gap: 0.4rem;
+    padding: 0.5rem;
+    border: 0;
+    background: transparent;
 }
 
 .menu-toggle span {
@@ -519,6 +522,14 @@ a:hover {
     border-radius: 10px;
     transition: width 1s ease;
 }
+
+.skill-python { width: 85%; }
+.skill-javascript { width: 80%; }
+.skill-cpp { width: 75%; }
+.skill-php { width: 80%; }
+.skill-html { width: 90%; }
+.skill-windows { width: 70%; }
+.skill-photoshop { width: 75%; }
 
 /* ============== Education Section ============== */
 .education-section {

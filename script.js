@@ -5,8 +5,10 @@ const navLinks = document.querySelectorAll('.nav-link');
 
 if (menuToggle) {
     menuToggle.addEventListener('click', () => {
-        menuToggle.classList.toggle('active');
-        navMenu.classList.toggle('active');
+        const isOpen = menuToggle.classList.toggle('active');
+        navMenu.classList.toggle('active', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
     });
 }
 
@@ -15,6 +17,10 @@ navLinks.forEach(link => {
     link.addEventListener('click', () => {
         if (menuToggle) menuToggle.classList.remove('active');
         navMenu.classList.remove('active');
+        if (menuToggle) {
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open navigation menu');
+        }
     });
 });
 
@@ -115,8 +121,17 @@ document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && navMenu && navMenu.classList.contains('active')) {
         if (menuToggle) menuToggle.classList.remove('active');
         navMenu.classList.remove('active');
+        if (menuToggle) {
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Open navigation menu');
+        }
     }
 });
+
+const currentYear = document.getElementById('currentYear');
+if (currentYear) {
+    currentYear.textContent = String(new Date().getFullYear());
+}
 
 // ============== Add Ripple Effect to Buttons ============== 
 function createRipple(event) {
