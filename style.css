@@ -246,9 +246,27 @@ a:hover {
 .hero-description {
     font-size: 1.1rem;
     opacity: 0.85;
-    margin-bottom: 2rem;
+    margin-bottom: 1rem;
     line-height: 1.8;
     animation: slideInUp 0.8s ease 0.2s backwards;
+}
+
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 2rem;
+    color: var(--text-lighter);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.availability span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--success);
+    box-shadow: 0 0 0 5px rgba(74, 222, 128, 0.12);
 }
 
 @keyframes slideInUp {
@@ -531,6 +549,87 @@ a:hover {
 .skill-windows { width: 70%; }
 .skill-photoshop { width: 75%; }
 
+/* ============== Projects Section ============== */
+.projects-section {
+    padding: 5rem 0;
+    background: var(--bg-dark);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 360px;
+    padding: 2rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: var(--shadow);
+}
+
+.project-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    color: var(--primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.project-card h3 {
+    color: var(--text-lighter);
+}
+
+.project-card p {
+    flex: 1;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.25rem 0;
+    list-style: none;
+}
+
+.project-tags li {
+    padding: 0.35rem 0.65rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    color: var(--text-light);
+    font-size: 0.82rem;
+}
+
+.project-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.project-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
 /* ============== Education Section ============== */
 .education-section {
     padding: 5rem 0;
@@ -768,6 +867,10 @@ a:hover {
     }
 
     .skills-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid {
         grid-template-columns: 1fr;
     }
 
